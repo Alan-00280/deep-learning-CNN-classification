@@ -69,3 +69,5 @@ catboost_info/
 *.tmp
 .~lock.*#
 output/
+
+college/

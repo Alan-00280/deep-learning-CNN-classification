@@ -1,0 +1,22 @@
+# ===== Inti eksperimen =====
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+imbalanced-learn>=0.12
+tensorflow>=2.16        # sudah termasuk Keras; butuh Python 3.9-3.12
+joblib>=1.3             # simpan/muat scaler.pkl dan pca.pkl
+
+# ===== Visualisasi =====
+matplotlib>=3.8
+seaborn>=0.13
+
+# ===== Notebook =====
+jupyter>=1.0
+ipykernel>=6.29
+
+# ===== Antarmuka (pilih salah satu) =====
+streamlit>=1.32
+# flask>=3.0
+
+# ===== Opsional: hyperparameter tuning =====
+# keras-tuner>=1.4
