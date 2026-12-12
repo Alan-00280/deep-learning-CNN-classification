@@ -1,0 +1,71 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ===== Virtual environment =====
+venv/
+.venv/
+env/
+ENV/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# ===== IDE / Editor =====
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Streamlit / Flask =====
+.streamlit/secrets.toml
+instance/
+*.log
+
+# ===== Environment & secrets =====
+.env
+*.env
+
+# ===== Data =====
+# Dataset dan hasil olahan biasanya besar; jangan di-commit.
+# Hapus baris ini bila dosen meminta dataset ikut di repo.
+data/*
+!data/.gitkeep
+!data/README.md
+
+# ===== Model & artefak training =====
+# Model terbaik untuk aplikasi (model, scaler, PCA) TETAP di-commit,
+# jadi hanya checkpoint dan log training yang diabaikan.
+models/checkpoints/
+checkpoints/
+logs/
+runs/
+tensorboard_logs/
+*.ckpt
+catboost_info/
+
+# Jika file model besar (> 100 MB) dan tidak ingin di-commit, aktifkan:
+# models/*.h5
+# models/*.keras
+# models/*.pkl
+
+# ===== Laporan & output sementara =====
+~$*.docx
+~$*.pptx
+*.tmp
+.~lock.*#
+output/
