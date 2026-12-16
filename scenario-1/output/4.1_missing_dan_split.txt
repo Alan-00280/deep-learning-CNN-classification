@@ -1,0 +1,15 @@
+=== RINGKASAN PRA-PEMROSESAN & PEMBAGIAN DATA (BAB 4.1) ===
+Dataset Mentah             : 48,204 baris x 9 kolom
+Duplikat Dihapus           : 17
+Dataset Bersih             : 48,187 baris
+holiday NaN -> 'None'      : 48,143 baris
+Anomali temp==0 (imputasi) : 10 baris (median train = 282.38 K)
+Anomali rain_1h>100 (imp.) : 1 baris (median train = 0.00 mm)
+Ambang Target Klasifikasi  : traffic_volume >= 5000
+Distribusi Kelas Awal      : Kelas 0 = 36,834 (76.44%), Kelas 1 = 11,353 (23.56%)
+Imbalance Ratio (IR)       : 3.24 : 1
+Fitur Sebelum Encoding     : 17
+Fitur Setelah Encoding     : 26
+Split Train (80%)          : (38549, 26) (0=29,467, 1=9,082)
+Split Test  (20%)          : (9638, 26) (0=7,367, 1=2,271)
+Scaler                     : MinMaxScaler (fit HANYA pada X_train)

@@ -1,0 +1,8 @@
+No,Tahap,Input Fitur,Output Fitur,Dipakai pada
+1,Dataset mentah,9,9,S1-S6
+2,Setelah rekayasa fitur waktu & seleksi dasar,9,17,S1-S6
+3,Setelah encoding (One-Hot),17,26,S1-S6
+4,Setelah MinMaxScaler,26,26,S1-S6
+5,Setelah PCA (varians >= 95%),26,15,"S2, S5, S6"
+6,Masukan CNN (tanpa PCA),26,"(26, 1)","S1, S3, S4"
+7,Masukan CNN (dengan PCA),15,"(15, 1)","S2, S5, S6"

@@ -1,0 +1,11 @@
+{
+  "filters": 64,
+  "kernel_size": 3,
+  "dense_units": 64,
+  "dropout_rate": 0.3,
+  "learning_rate": 0.001,
+  "batch_size": 64,
+  "best_trial": 1,
+  "tuning_val_accuracy": 0.9398,
+  "tuning_val_loss": 0.1444
+}

@@ -1,0 +1,10 @@
+No,Nama Fitur,Tipe Data,Missing Mentah,Unique,Keterangan
+1,holiday,str,48143,11,Hari libur nasional AS (NaN = hari biasa / None)
+2,temp,float64,0,5843,Suhu rata-rata dalam satuan Kelvin
+3,rain_1h,float64,0,372,Curah hujan dalam 1 jam terakhir (mm)
+4,snow_1h,float64,0,12,Curah salju dalam 1 jam terakhir (mm)
+5,clouds_all,int64,0,60,Persentase tutupan awan (0-100%)
+6,weather_main,str,0,11,Kategori utama kondisi cuaca
+7,weather_description,str,0,38,Deskripsi rinci kondisi cuaca
+8,date_time,str,0,40575,Stempel waktu pengamatan per jam (CST)
+9,traffic_volume,int64,0,6704,Volume lalu lintas per jam arah barat I-94 (target -> biner)

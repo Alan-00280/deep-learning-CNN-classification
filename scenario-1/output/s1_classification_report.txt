@@ -1,0 +1,23 @@
+=== LAPORAN EVALUASI SKENARIO 1 (BASELINE CNN) ===
+Jumlah Fitur Masukan       : 26 -> reshape (26, 1)
+Epoch Terakhir / Terbaik   : 47 / 37
+Waktu Training             : 78.2214 detik
+Waktu Testing              : 0.1267 detik
+Akurasi Uji                : 94.52% -> Target > 85%: TERCAPAI
+Selisih Akurasi Train-Test : 0.48%
+
+--- Confusion Matrix Data Uji ---
+TN (Normal tepat)          : 7,095
+FP (Normal salah Padat)    : 272
+FN (Padat luput/salah)     : 256
+TP (Padat tepat)           : 2,015
+
+--- Classification Report (Data Uji) ---
+              precision    recall  f1-score   support
+
+  Normal (0)     0.9652    0.9631    0.9641      7367
+   Padat (1)     0.8811    0.8873    0.8842      2271
+
+    accuracy                         0.9452      9638
+   macro avg     0.9231    0.9252    0.9241      9638
+weighted avg     0.9454    0.9452    0.9453      9638

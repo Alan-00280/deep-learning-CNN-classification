@@ -1,0 +1,24 @@
+=== LAPORAN EVALUASI SKENARIO 2 (PCA + CNN) ===
+Fitur Awal -> Komponen PCA : 26 -> 15 komponen (reduksi 42.31%)
+Bentuk Masukan CNN         : (15, 1)
+Epoch Terakhir / Terbaik   : 38 / 28
+Waktu Training             : 49.4260 detik
+Waktu Testing              : 0.0944 detik
+Akurasi Uji                : 93.58% -> Target > 85%: TERCAPAI
+Selisih Akurasi Train-Test : 0.43%
+
+--- Confusion Matrix Data Uji ---
+TN (Normal tepat)          : 7,082
+FP (Normal salah Padat)    : 285
+FN (Padat luput/salah)     : 334
+TP (Padat tepat)           : 1,937
+
+--- Classification Report (Data Uji) ---
+              precision    recall  f1-score   support
+
+  Normal (0)     0.9550    0.9613    0.9581      7367
+   Padat (1)     0.8717    0.8529    0.8622      2271
+
+    accuracy                         0.9358      9638
+   macro avg     0.9133    0.9071    0.9102      9638
+weighted avg     0.9354    0.9358    0.9355      9638

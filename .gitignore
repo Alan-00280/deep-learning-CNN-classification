@@ -68,6 +68,5 @@ catboost_info/
 ~$*.pptx
 *.tmp
 .~lock.*#
-output/
 
 college/
