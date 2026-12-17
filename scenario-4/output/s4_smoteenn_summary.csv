@@ -1,0 +1,3 @@
+Tahap,Kelas 0 (Normal),Kelas 1 (Padat),Total,Imbalance Ratio
+Sebelum SMOTE-ENN (Train Subset),23573,7266,30839,3.24
+Sesudah SMOTE-ENN (Resampled),18929,21156,40085,1.12
