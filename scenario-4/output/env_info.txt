@@ -1,0 +1,14 @@
+=== INFORMASI LINGKUNGAN & PUSTAKA (BAB 3.1) ===
+  OS / Platform         : Windows-11-10.0.26300-SP0
+  Processor             : AMD64 Family 25 Model 124 Stepping 0, AuthenticAMD
+  CPU Count             : 12
+  Python                : 3.14.2
+  TensorFlow / Keras    : 2.22.0-rc0
+  Scikit-learn          : 1.9.1
+  Imbalanced-learn      : 0.14.2
+  NumPy                 : 2.5.3
+  Pandas                : 3.0.6
+  Matplotlib            : 3.11.2
+  Seaborn               : 0.13.2
+  Joblib                : 1.6.0
+  GPU Devices           : None (CPU mode)

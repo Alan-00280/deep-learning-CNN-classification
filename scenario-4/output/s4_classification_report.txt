@@ -1,0 +1,26 @@
+=== LAPORAN EVALUASI SKENARIO 4 (SMOTE-ENN + CNN) ===
+Jumlah Fitur Masukan       : 26 -> bentuk (26, 1)
+Sampel Train Sebelum       : 30,839 (0=23,573, 1=7,266, IR=3.2443:1)
+Sampel Train SMOTE-ENN     : 40,085 (0=18,929, 1=21,156, IR=1.1177:1)
+Waktu Resampling SMOTE-ENN : 3.4565 detik
+Epoch Terakhir / Terbaik   : 12 / 2
+Waktu Training CNN         : 46.4540 detik
+Waktu Testing              : 0.2588 detik
+Akurasi Uji                : 90.91% -> Target > 85%: TERCAPAI
+Selisih Akurasi Train-Test : 0.28%
+
+--- Confusion Matrix Data Uji ---
+TN (Normal tepat)          : 6,612
+FP (Normal salah Padat)    : 755
+FN (Padat luput/salah)     : 121
+TP (Padat tepat)           : 2,150
+
+--- Classification Report (Data Uji) ---
+              precision    recall  f1-score   support
+
+  Normal (0)     0.9820    0.8975    0.9379      7367
+   Padat (1)     0.7401    0.9467    0.8308      2271
+
+    accuracy                         0.9091      9638
+   macro avg     0.8611    0.9221    0.8843      9638
+weighted avg     0.9250    0.9091    0.9126      9638
