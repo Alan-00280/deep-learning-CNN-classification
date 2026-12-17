@@ -1,0 +1,16 @@
+S5 — PCA + SMOTE + CNN
+Parameter         Terverifikasi dengan S1 (trial 1)
+Fitur masukan     15
+Epoch terbaik     25 dari 35
+Waktu training    153.2055 s
+Waktu testing     0.2307 s
+Akurasi uji       92.97% (target > 85% TERCAPAI)
+
+              precision    recall  f1-score   support
+
+      Normal     0.9741    0.9328    0.9530      7367
+       Padat     0.8084    0.9194    0.8603      2271
+
+    accuracy                         0.9297      9638
+   macro avg     0.8912    0.9261    0.9067      9638
+weighted avg     0.9350    0.9297    0.9312      9638
