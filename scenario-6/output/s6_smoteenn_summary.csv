@@ -1,0 +1,3 @@
+Tahap,Kelas 0 (Normal),Kelas 1 (Padat),Total,Imbalance Ratio
+Sebelum SMOTE-ENN (PCA Train Subset),23573,7266,30839,3.24
+Sesudah SMOTE-ENN (PCA Resampled),19251,21061,40312,1.09

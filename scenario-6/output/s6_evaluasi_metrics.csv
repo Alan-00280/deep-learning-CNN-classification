@@ -1,0 +1,8 @@
+Metrik,Data Latih,Data Uji
+Akurasi,0.8977,0.8944
+Presisi,0.7111,0.7051
+Recall,0.9531,0.9485
+F1-Score,0.8145,0.8089
+AUC,0.9707,0.9699
+Waktu Training (detik),48.1129,
+Waktu Testing (detik),,0.2327
