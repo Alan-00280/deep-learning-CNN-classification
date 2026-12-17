@@ -1,0 +1,28 @@
+=== LAPORAN EVALUASI SKENARIO 6 (PCA + SMOTE-ENN + CNN) ===
+Fitur Awal -> Komponen PCA : 26 -> 15 komponen (reduksi 42.31%)
+Bentuk Masukan CNN         : (15, 1)
+Waktu Ekstraksi PCA        : 0.0308 detik
+Sampel Train Sebelum       : 30,839 (0=23,573, 1=7,266, IR=3.2443:1)
+Sampel Train SMOTE-ENN     : 40,312 (0=19,251, 1=21,061, IR=1.094:1)
+Waktu Resampling SMOTE-ENN : 3.2469 detik
+Epoch Terakhir / Terbaik   : 14 / 4
+Waktu Training CNN         : 48.1129 detik
+Waktu Testing              : 0.2327 detik
+Akurasi Uji                : 89.44% -> Target > 85%: TERCAPAI
+Selisih Akurasi Train-Test : 0.33%
+
+--- Confusion Matrix Data Uji ---
+TN (Normal tepat)          : 6,466
+FP (Normal salah Padat)    : 901
+FN (Padat luput/salah)     : 117
+TP (Padat tepat)           : 2,154
+
+--- Classification Report (Data Uji) ---
+              precision    recall  f1-score   support
+
+  Normal (0)     0.9822    0.8777    0.9270      7367
+   Padat (1)     0.7051    0.9485    0.8089      2271
+
+    accuracy                         0.8944      9638
+   macro avg     0.8437    0.9131    0.8679      9638
+weighted avg     0.9169    0.8944    0.8992      9638

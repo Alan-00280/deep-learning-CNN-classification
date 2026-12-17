@@ -1,0 +1,4 @@
+Pasangan,Delta_Akurasi,Delta_Presisi,Delta_Recall,Delta_F1_Score,Delta_AUC,Delta_Waktu_Train_s,Delta_Waktu_Test_s
+S6 - S1,-0.0508,-0.176,0.0612,-0.0753,-0.0155,-30.1085,0.106
+S6 - S2,-0.0414,-0.1666,0.0956,-0.0533,-0.01,-1.3131,0.1383
+S6 - S4,-0.0147,-0.035,0.0018,-0.0219,-0.0015,1.6589,-0.0261
