@@ -1,0 +1,18 @@
+{
+  "best_scenario_id": "S1",
+  "best_scenario_name": "S1 (Baseline)",
+  "pipeline": "MinMaxScaler + CNN",
+  "n_features": 26,
+  "uses_pca": false,
+  "metrics_test": {
+    "accuracy": 0.9452,
+    "precision": 0.8811,
+    "recall": 0.8873,
+    "f1_score": 0.8842,
+    "auc": 0.9854,
+    "train_time_s": 78.2214,
+    "test_time_s": 0.1267
+  },
+  "runner_up_id": "S3",
+  "runner_up_name": "S3 (SMOTE)"
+}
