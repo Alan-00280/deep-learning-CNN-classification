@@ -15,7 +15,8 @@ jupyter>=1.0
 ipykernel>=6.29
 
 # ===== Antarmuka (pilih salah satu) =====
-streamlit>=1.32
+streamlit>=1.52
+altair>=5.0
 # flask>=3.0
 
 # ===== Opsional: hyperparameter tuning =====
