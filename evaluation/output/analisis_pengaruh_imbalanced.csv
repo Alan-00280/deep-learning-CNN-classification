@@ -1,0 +1,5 @@
+Perbandingan,Delta_Akurasi,Delta_Presisi,Delta_Recall,Delta_F1_Score,Delta_AUC,Delta_Waktu_Train_s,Delta_Waktu_Train_pct,Delta_Waktu_Test_s
+S3 (SMOTE) - S1 (Baseline),-0.0049,-0.0435,0.0392,-0.0044,-0.0008,73.1256,93.49,0.1711
+S4 (SMOTE-ENN) - S1 (Baseline),-0.0361,-0.141,0.0594,-0.0534,-0.014,-31.7674,-40.61,0.1321
+S5 (PCA+SMOTE) - S2 (PCA),-0.0061,-0.0633,0.0665,-0.0019,-0.0006,103.7795,209.97,0.1363
+S6 (PCA+SMOTE-ENN) - S2 (PCA),-0.0414,-0.1666,0.0956,-0.0533,-0.01,-1.3131,-2.66,0.1383
