@@ -1,0 +1,16 @@
+S3 — SMOTE + CNN
+Parameter         Terverifikasi dengan S1 (trial 1)
+Fitur masukan     26
+Epoch terbaik     20 dari 30
+Waktu training    151.3470 s
+Waktu testing     0.2978 s
+Akurasi uji       94.03% (target > 85% TERCAPAI)
+
+              precision    recall  f1-score   support
+
+      Normal     0.9766    0.9446    0.9603      7367
+       Padat     0.8376    0.9265    0.8798      2271
+
+    accuracy                         0.9403      9638
+   macro avg     0.9071    0.9355    0.9201      9638
+weighted avg     0.9438    0.9403    0.9413      9638
